@@ -1,8 +1,3 @@
-## Hi there 👋
-
-<!--
-
-**Here are some ideas to get you started:**
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=38&duration=2200&pause=500&color=00FF88&center=true&vCenter=true&width=950&height=65&lines=ELEX+II+%2F%2F+GOD+MODE;GOD_MODE+%2F%2F+HEALTH;TOGGLE+%2F%2F+PRESETS" alt="typing">
 </p>
